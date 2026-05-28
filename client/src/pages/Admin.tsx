@@ -317,7 +317,8 @@ export default function Admin() {
                 type="text"
                 placeholder="Timestamp"
                 value={formData.date}
-                readOnly
+onChange={(e) => setFormData({ ...formData, date: e.target.value })}
+               
                 className="border border-gray-300 rounded-lg px-4 py-3 bg-gray-50 text-gray-400 focus:outline-none focus:ring-2 cursor-not-allowed"
                 style={{ "--tw-ring-color": accentColor } as any}
               />
